@@ -49,7 +49,7 @@ const Portfolio = ({ login }) => {
           LOADING....
         </div>
       ) : (
-        <div className="w-full bg-black p-5 flex flex-wrap justify-center gap-5">
+        <div className="w-full bg-gradient-to-b via-blue-400  p-5 flex flex-wrap justify-center gap-5">
           {portfolioData.map((item) => (
             <div
               key={item._id}
