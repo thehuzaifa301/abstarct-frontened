@@ -7,7 +7,7 @@ const Footer = () => {
     <div className='= bg-black  h-auto mt-10 cursor-pointer '>
      <div className='flex flex-wrap justify-center justify-row h-auto' >
       <div className='w-70 h-auto mx-4 my-5 p-3'>
-       <h1 className='text-3xl text-blue-400 font-bold'>ABSTRACT DESIGN</h1>
+       <h1 className='text-3xl text-blue-400 font-bold'>ABSTRACT DEXIGN</h1>
        <p className='text-gray-500 py-5 ' >"Where concepts breathe—and brands come alive"</p>
       </div>
       <div className='w-70 h-auto mx-5 p-3'>
