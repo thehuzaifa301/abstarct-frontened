@@ -29,9 +29,7 @@ const Portfolio = ({ login }) => {
       await axios.delete(
         `https://abstarct-backened.vercel.app/api/image/${id}`
       );
-      setPortfolioData(prev =>
-        prev.filter(image => image._id !== id)
-      );
+      setPortfolioData(prev => prev.filter(image => image._id !== id));
     } catch (error) {
       console.error('Error deleting image:', error.message);
       alert("Failed to delete image");

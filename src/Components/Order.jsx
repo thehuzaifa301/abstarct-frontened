@@ -18,10 +18,7 @@ const Order = () => {
         "https://abstarct-backened.vercel.app/api/sentorder",
         { name, email, message }
       );
-
       setStatus("✅ Order sent successfully!");
-
-      // reset form
       setName("");
       setEmail("");
       setMessage("");
@@ -46,9 +43,7 @@ const Order = () => {
             onChange={(e) => setName(e.target.value)}
             className="m-2 p-2 rounded-lg border-2 border-blue-400 bg-white"
           />
-
           <br />
-
           <input
             type="email"
             placeholder="Email"
@@ -57,9 +52,7 @@ const Order = () => {
             onChange={(e) => setEmail(e.target.value)}
             className="m-2 p-2 rounded-lg border-2 border-blue-400 bg-white"
           />
-
           <br />
-
           <textarea
             rows={5}
             placeholder="Message"
@@ -68,9 +61,7 @@ const Order = () => {
             onChange={(e) => setMessage(e.target.value)}
             className="m-2 p-2 rounded-lg border-2 sm:w-1/2 border-blue-400 bg-white"
           />
-
           <br />
-
           <button
             type="submit"
             disabled={loading}
